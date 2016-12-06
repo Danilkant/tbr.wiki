@@ -15,7 +15,7 @@ Danil sá um Angular/HTML/CSS/PHP og Database
 Síðan byggir á því að maður skrái user sem getur svo skráð sig í lið. Liðið getur svo skráð sig í mót sem keppir svo í riðli. Við notum Angular til þess að birta gögnin sem sótt eru með PHP. Gögnin eru svo unnin til þess að JS skilji og birt á síðu. Síðan er svo með Log in og Sign up kerfi sem notast við Blowfish hashing fyrir password, og notast við cookies.
 
 ### Næstu skref
-Næstu skref að verkefninu væri eflaust að klára alla virkni sem vantaði upp á. Það mætti bæta (ideas?)
+Næstu skref að verkefninu væri eflaust að klára alla virkni sem vantaði upp á. Buta niður main.js skrá. Betri hönnun.
 
 ### Samantekt
 Þetta tókst ágætlega til, það var þó kannski ekki endilega besta lausnin að vinna með svona þungt framework en við lærðum mikið af þessu. Við unnum þetta mjög aðskilið, hittumst þó af og til og ræddum hvað við vildum gera og svo var þessu öllu púslað saman í endann.
